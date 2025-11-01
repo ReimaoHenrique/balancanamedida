@@ -1,20 +1,40 @@
 // src/components/Header.tsx
+'use client';
+
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 
 const Header = () => {
+  const pathname = usePathname();
+
+  const navLinks = [
+    { href: '/triagem', label: 'Triagem' },
+    { href: '/consultas', label: 'Consultas' },
+    { href: '/prontuarios', label: 'Prontuários' },
+    { href: '/farmacia', label: 'Farmácia' },
+    { href: '/contato', label: 'Contato' },
+  ];
+
   return (
-    <header className="bg-green-700 text-white p-4 shadow-md">
+    <header className="sticky top-0 z-50 bg-green-700/80 backdrop-blur-lg text-white p-4">
       <div className="container mx-auto flex justify-between items-center">
         <h1 className="text-2xl font-bold">
           <Link href="/">Balança na Medida Verde</Link>
         </h1>
         <nav>
           <ul className="flex space-x-4">
-            <li><Link href="/triagem" className="hover:text-green-200">Triagem</Link></li>
-            <li><Link href="/consultas" className="hover:text-green-200">Consultas</Link></li>
-            <li><Link href="/prontuarios" className="hover:text-green-200">Prontuários</Link></li>
-            <li><Link href="/farmacia" className="hover:text-green-200">Farmácia</Link></li>
-            <li><Link href="/contato" className="hover:text-green-200">Contato</Link></li>
+            {navLinks.map((link) => (
+              <li key={link.href}>
+                <Link
+                  href={link.href}
+                  className={`transition-colors hover:text-green-200 ${
+                    pathname === link.href ? 'font-bold border-b-2 border-white' : ''
+                  }`}
+                >
+                  {link.label}
+                </Link>
+              </li>
+            ))}
           </ul>
         </nav>
       </div>
