@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Avaliação de Peso",
+    "description": "Avaliação completa do peso e composição corporal.",
+    "link": "/triagem/avaliacao-de-peso"
+  },
+  {
+    "id": 2,
+    "title": "Medição de Pressão",
+    "description": "Aferição da pressão arterial e monitoramento.",
+    "link": "/triagem/medicao-de-pressao"
+  },
+  {
+    "id": 3,
+    "title": "Histórico de Saúde",
+    "description": "Coleta de informações sobre o histórico de saúde do paciente.",
+    "link": "/triagem/historico-de-saude"
+  }
+]

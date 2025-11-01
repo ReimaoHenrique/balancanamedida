@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Ver Prontuário",
+    "description": "Acesse seu prontuário médico completo.",
+    "link": "/prontuarios/ver"
+  },
+  {
+    "id": 2,
+    "title": "Resultados de Exames",
+    "description": "Confira os resultados dos seus últimos exames.",
+    "link": "/prontuarios/exames"
+  },
+  {
+    "id": 3,
+    "title": "Atualizar Informações",
+    "description": "Mantenha seus dados e informações de saúde atualizados.",
+    "link": "/prontuarios/atualizar"
+  }
+]
